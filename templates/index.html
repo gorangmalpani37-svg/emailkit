@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailKit — Free Email Verifier & Finder</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', -apple-system, sans-serif; background: #fafafa; color: #111; min-height: 100vh; }
+        a { color: inherit; text-decoration: none; }
+
+        /* --- Nav --- */
+        .nav { background: white; border-bottom: 1px solid #eee; height: 52px; display: flex; align-items: center; padding: 0 24px; position: sticky; top: 0; z-index: 50; }
+        .nav-logo { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 17px; }
+        .nav-logo-mark { width: 26px; height: 26px; background: #16a34a; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-size: 11px; font-weight: 800; }
+        .nav-tabs { display: flex; gap: 2px; margin-left: 36px; }
+        .nav-tab { padding: 6px 14px; border-radius: 6px; font-size: 13px; font-weight: 500; color: #888; cursor: pointer; border: none; background: none; transition: all 0.15s; }
+        .nav-tab:hover { color: #111; background: #f5f5f5; }
+        .nav-tab.active { color: #111; background: #f0f0f0; font-weight: 600; }
+        .nav-right { margin-left: auto; }
+        .nav-settings { padding: 6px 12px; border: 1px solid #e5e5e5; border-radius: 7px; font-size: 12px; font-weight: 500; color: #666; cursor: pointer; background: white; }
+        .nav-settings:hover { border-color: #16a34a; color: #16a34a; }
+
+        /* --- Hero --- */
+        .hero { background: white; border-bottom: 1px solid #eee; padding: 48px 24px 52px; text-align: center; }
+        .hero-title { font-size: 32px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; line-height: 1.2; }
+        .hero-title span { color: #16a34a; }
+        .hero-sub { font-size: 15px; color: #666; margin-bottom: 28px; max-width: 460px; margin-left: auto; margin-right: auto; }
+        .hero-input-wrap { max-width: 520px; margin: 0 auto; display: flex; gap: 0; border: 2px solid #e5e5e5; border-radius: 10px; overflow: hidden; transition: border-color 0.15s; background: white; }
+        .hero-input-wrap:focus-within { border-color: #16a34a; }
+        .hero-input { flex: 1; padding: 14px 18px; border: none; font-size: 15px; font-family: 'JetBrains Mono', monospace; outline: none; background: transparent; }
+        .hero-input::placeholder { color: #bbb; font-family: 'Inter', sans-serif; }
+        .hero-btn { padding: 14px 28px; background: #16a34a; color: white; border: none; font-size: 14px; font-weight: 700; cursor: pointer; transition: background 0.15s; white-space: nowrap; }
+        .hero-btn:hover { background: #15803d; }
+        .hero-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+        .hero-trust { display: flex; gap: 24px; justify-content: center; margin-top: 18px; font-size: 12px; color: #999; }
+        .hero-trust-item { display: flex; align-items: center; gap: 5px; }
+        .hero-trust-dot { width: 5px; height: 5px; border-radius: 50%; background: #16a34a; }
+        .hero-counter { margin-top: 10px; font-size: 12px; color: #bbb; }
+
+        /* --- Finder Hero (different inputs) --- */
+        .finder-inputs { max-width: 520px; margin: 0 auto; }
+        .finder-row { display: flex; gap: 8px; margin-bottom: 8px; }
+        .finder-field { flex: 1; padding: 12px 14px; border: 1.5px solid #e5e5e5; border-radius: 8px; font-size: 14px; font-family: inherit; outline: none; transition: border-color 0.15s; }
+        .finder-field:focus { border-color: #16a34a; }
+        .finder-field.mono { font-family: 'JetBrains Mono', monospace; }
+        .finder-btn { width: 100%; padding: 13px; background: #16a34a; color: white; border: none; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; }
+        .finder-btn:hover { background: #15803d; }
+
+        /* --- Result card (below hero) --- */
+        .result-wrap { max-width: 520px; margin: -1px auto 0; }
+        .result-card { background: white; border: 1px solid #e5e5e5; border-radius: 0 0 12px 12px; overflow: hidden; display: none; box-shadow: 0 4px 12px rgba(0,0,0,0.04); }
+        .result-card.show { display: block; }
+        .rc-header { padding: 16px 20px; display: flex; align-items: center; gap: 10px; }
+        .rc-header.valid { background: #f0fdf4; }
+        .rc-header.invalid { background: #fef2f2; }
+        .rc-header.catch_all { background: #fffbeb; }
+        .rc-header.unknown, .rc-header.not_found { background: #f9fafb; }
+        .rc-dot { width: 10px; height: 10px; border-radius: 50%; }
+        .rc-dot.valid { background: #16a34a; }
+        .rc-dot.invalid { background: #dc2626; }
+        .rc-dot.catch_all { background: #d97706; }
+        .rc-dot.unknown, .rc-dot.not_found { background: #9ca3af; }
+        .rc-label { font-weight: 700; font-size: 15px; }
+        .rc-label.valid { color: #166534; }
+        .rc-label.invalid { color: #991b1b; }
+        .rc-label.catch_all { color: #92400e; }
+        .rc-label.unknown, .rc-label.not_found { color: #6b7280; }
+        .rc-row { display: flex; padding: 10px 20px; font-size: 13px; border-top: 1px solid #f3f4f6; }
+        .rc-row-k { color: #999; width: 90px; flex-shrink: 0; }
+        .rc-row-v { color: #111; font-weight: 500; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+
+        /* --- Bulk Section --- */
+        .bulk-section { max-width: 900px; margin: 0 auto; padding: 32px 24px; }
+        .bulk-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+        .bulk-title { font-size: 18px; font-weight: 700; }
+        .bulk-actions { display: flex; gap: 8px; }
+        .btn-sm { padding: 7px 16px; border-radius: 7px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid #e5e5e5; background: white; color: #666; transition: all 0.15s; }
+        .btn-sm:hover { border-color: #16a34a; color: #16a34a; }
+        .btn-green-sm { padding: 7px 16px; border-radius: 7px; font-size: 12px; font-weight: 600; cursor: pointer; border: none; background: #16a34a; color: white; }
+        .btn-green-sm:hover { background: #15803d; }
+
+        /* Upload card */
+        .upload-card { background: white; border: 1px solid #e5e5e5; border-radius: 12px; padding: 28px; margin-bottom: 20px; }
+        .upload-drop { border: 2px dashed #d5d5d5; border-radius: 10px; padding: 36px 20px; text-align: center; cursor: pointer; transition: all 0.15s; background: #fcfcfc; }
+        .upload-drop:hover, .upload-drop.dragover { border-color: #16a34a; background: #f0fdf4; }
+        .upload-drop-text { font-size: 14px; color: #666; font-weight: 500; }
+        .upload-drop-sub { font-size: 12px; color: #aaa; margin-top: 4px; }
+        .upload-drop input[type=file] { display: none; }
+        .upload-or { text-align: center; font-size: 12px; color: #bbb; margin: 12px 0; }
+        .paste-toggle { background: none; border: none; font-size: 12px; color: #16a34a; cursor: pointer; font-weight: 600; text-decoration: underline; }
+
+        /* Paste area */
+        .paste-area { display: none; }
+        .paste-area.show { display: block; }
+        .paste-textarea { width: 100%; min-height: 100px; border: 1.5px solid #e5e5e5; border-radius: 8px; padding: 12px; font-size: 13px; font-family: 'JetBrains Mono', monospace; outline: none; resize: vertical; }
+        .paste-textarea:focus { border-color: #16a34a; }
+
+        /* Column selector */
+        .col-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+        .col-label { font-size: 12px; font-weight: 600; color: #888; }
+        .col-select { padding: 6px 10px; border: 1px solid #e5e5e5; border-radius: 6px; font-size: 12px; background: white; }
+        .start-btn { margin-top: 14px; padding: 11px 28px; background: #16a34a; color: white; border: none; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; width: 100%; }
+        .start-btn:hover { background: #15803d; }
+        .start-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+        /* Stats bar */
+        .stats-bar { display: flex; gap: 16px; margin-bottom: 16px; flex-wrap: wrap; }
+        .stat-pill { background: white; border: 1px solid #e5e5e5; border-radius: 8px; padding: 10px 16px; display: flex; align-items: baseline; gap: 6px; }
+        .stat-num { font-size: 18px; font-weight: 800; }
+        .stat-num.green { color: #16a34a; }
+        .stat-num.red { color: #dc2626; }
+        .stat-num.amber { color: #d97706; }
+        .stat-num.grey { color: #9ca3af; }
+        .stat-txt { font-size: 11px; color: #999; font-weight: 500; text-transform: uppercase; letter-spacing: 0.3px; }
+
+        /* Progress */
+        .progress-wrap { margin-bottom: 16px; display: none; }
+        .progress-wrap.show { display: block; }
+        .progress-bar { height: 5px; background: #eee; border-radius: 3px; overflow: hidden; }
+        .progress-fill { height: 100%; background: #16a34a; border-radius: 3px; transition: width 0.3s; }
+        .progress-text { font-size: 12px; color: #999; margin-top: 4px; }
+
+        /* Live table */
+        .live-table-wrap { background: white; border: 1px solid #e5e5e5; border-radius: 12px; overflow: hidden; }
+        .live-table { width: 100%; border-collapse: collapse; }
+        .live-table th { text-align: left; padding: 10px 16px; font-size: 11px; font-weight: 600; color: #999; text-transform: uppercase; letter-spacing: 0.3px; border-bottom: 1px solid #eee; background: #fafafa; }
+        .live-table td { padding: 9px 16px; font-size: 13px; border-bottom: 1px solid #f5f5f5; }
+        .live-table tr:last-child td { border-bottom: none; }
+        .live-table tr:hover td { background: #fafffe; }
+        .live-table .email-cell { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #374151; }
+        .live-table .method-cell { font-size: 12px; color: #888; }
+        .live-table .time-cell { font-size: 12px; color: #bbb; }
+
+        /* Badge */
+        .badge { display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2px; }
+        .badge.valid { background: #dcfce7; color: #16a34a; }
+        .badge.invalid { background: #fee2e2; color: #dc2626; }
+        .badge.catch_all { background: #fef3c7; color: #d97706; }
+        .badge.resolved { background: #dbeafe; color: #2563eb; }
+        .badge.unknown, .badge.not_found { background: #f3f4f6; color: #888; }
+
+        /* BYOK Panel */
+        .byok-bg { position: fixed; inset: 0; background: rgba(0,0,0,0.25); z-index: 100; display: none; }
+        .byok-bg.open { display: block; }
+        .byok-panel { position: fixed; top: 0; right: 0; bottom: 0; width: 360px; max-width: 100vw; background: white; z-index: 101; padding: 24px; box-shadow: -4px 0 20px rgba(0,0,0,0.08); transform: translateX(100%); transition: transform 0.2s; overflow-y: auto; }
+        .byok-panel.open { transform: translateX(0); }
+        .byok-close { position: absolute; top: 16px; right: 16px; background: none; border: none; font-size: 20px; cursor: pointer; color: #aaa; }
+        .byok-title { font-size: 17px; font-weight: 700; margin-bottom: 3px; }
+        .byok-sub { font-size: 12px; color: #888; margin-bottom: 20px; }
+        .byok-group { margin-bottom: 14px; }
+        .byok-label { font-size: 11px; font-weight: 600; color: #888; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 4px; }
+        .byok-row { display: flex; gap: 6px; }
+        .byok-input { flex: 1; padding: 8px 10px; border: 1.5px solid #e5e5e5; border-radius: 7px; font-size: 12px; font-family: 'JetBrains Mono', monospace; outline: none; }
+        .byok-input:focus { border-color: #16a34a; }
+        .byok-test { padding: 8px 12px; border: 1px solid #e5e5e5; border-radius: 7px; background: white; font-size: 11px; font-weight: 600; cursor: pointer; color: #888; }
+        .byok-test.pass { border-color: #16a34a; color: #16a34a; background: #f0fdf4; }
+        .byok-test.fail { border-color: #dc2626; color: #dc2626; background: #fef2f2; }
+        .byok-save { width: 100%; padding: 11px; background: #16a34a; color: white; border: none; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; margin-top: 14px; }
+
+        /* Spinner */
+        .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid rgba(255,255,255,0.3); border-top-color: white; border-radius: 50%; animation: spin 0.6s linear infinite; vertical-align: middle; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .hidden { display: none !important; }
+        @media (max-width: 600px) {
+            .hero-title { font-size: 24px; }
+            .hero-input-wrap { flex-direction: column; }
+            .hero-btn { border-radius: 0 0 8px 8px; }
+            .finder-row { flex-direction: column; }
+            .stats-bar { flex-direction: column; }
+            .nav-tabs { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="nav">
+    <div class="nav-logo">
+        <div class="nav-logo-mark">EK</div>
+        <span>Email<span style="color:#16a34a">Kit</span></span>
+    </div>
+    <div class="nav-tabs">
+        <button class="nav-tab active" id="nav-verify" onclick="switchPage('verify')">Verifier</button>
+        <button class="nav-tab" id="nav-find" onclick="switchPage('find')">Finder</button>
+        <button class="nav-tab" id="nav-bulk" onclick="switchPage('bulk')">Bulk Upload</button>
+    </div>
+    <div class="nav-right">
+        <button class="nav-settings" onclick="openBYOK()">&#9881; API Keys</button>
+    </div>
+</nav>
+
+<!-- ====== VERIFIER PAGE ====== -->
+<div id="page-verify">
+    <div class="hero">
+        <h1 class="hero-title">Free Email <span>Verifier</span></h1>
+        <p class="hero-sub">Check if any email address is valid, invalid, or catch-all. No signup required.</p>
+        <div class="hero-input-wrap">
+            <input class="hero-input" id="v-email" type="email" placeholder="Enter an email address..." onkeydown="if(event.key==='Enter')doVerify()">
+            <button class="hero-btn" id="v-btn" onclick="doVerify()">Verify</button>
+        </div>
+        <div class="hero-trust">
+            <div class="hero-trust-item"><div class="hero-trust-dot"></div> 99% accuracy</div>
+            <div class="hero-trust-item"><div class="hero-trust-dot"></div> No signup needed</div>
+            <div class="hero-trust-item"><div class="hero-trust-dot"></div> Instant results</div>
+        </div>
+        <div class="hero-counter" id="v-counter"></div>
+    </div>
+    <div class="result-wrap">
+        <div class="result-card" id="v-result"></div>
+    </div>
+</div>
+
+<!-- ====== FINDER PAGE ====== -->
+<div id="page-find" class="hidden">
+    <div class="hero">
+        <h1 class="hero-title">Free Email <span>Finder</span></h1>
+        <p class="hero-sub">Find anyone's email address with just their name and company domain.</p>
+        <div class="finder-inputs">
+            <div class="finder-row">
+                <input class="finder-field" id="f-first" placeholder="First name">
+                <input class="finder-field" id="f-last" placeholder="Last name">
+            </div>
+            <input class="finder-field mono" id="f-domain" placeholder="Company domain (e.g. acme.com)" style="width:100%;margin-bottom:8px;" onkeydown="if(event.key==='Enter')doFind()">
+            <button class="finder-btn" id="f-btn" onclick="doFind()">Find Email</button>
+        </div>
+        <div class="hero-trust">
+            <div class="hero-trust-item"><div class="hero-trust-dot"></div> 8 permutation patterns</div>
+            <div class="hero-trust-item"><div class="hero-trust-dot"></div> Multi-layer verification</div>
+            <div class="hero-trust-item"><div class="hero-trust-dot"></div> Pattern learning</div>
+        </div>
+        <div class="hero-counter" id="f-counter"></div>
+    </div>
+    <div class="result-wrap">
+        <div class="result-card" id="f-result"></div>
+    </div>
+</div>
+
+<!-- ====== BULK UPLOAD PAGE ====== -->
+<div id="page-bulk" class="hidden">
+    <div class="bulk-section">
+        <div class="bulk-header">
+            <div class="bulk-title">Bulk Email Verification</div>
+            <div class="bulk-actions">
+                <button class="btn-sm hidden" id="bulk-download" onclick="downloadResults()">Download CSV</button>
+            </div>
+        </div>
+
+        <!-- Upload card -->
+        <div class="upload-card" id="upload-card">
+            <div class="upload-drop" id="bulk-drop" onclick="document.getElementById('bulk-file').click()">
+                <div class="upload-drop-text">Drop your CSV file here or click to upload</div>
+                <div class="upload-drop-sub">Up to 100,000 emails per batch</div>
+                <input type="file" id="bulk-file" accept=".csv,.txt" onchange="handleBulkFile(this)">
+            </div>
+            <div class="upload-or">or</div>
+            <div style="text-align:center;"><button class="paste-toggle" onclick="toggleBulkPaste()">Paste emails manually</button></div>
+            <div class="paste-area" id="bulk-paste-area">
+                <textarea class="paste-textarea" id="bulk-paste" placeholder="Paste emails, one per line..."></textarea>
+            </div>
+            <div class="hidden" id="bulk-col-row">
+                <div class="col-row">
+                    <span class="col-label">Email column:</span>
+                    <select class="col-select" id="bulk-col-select"></select>
+                </div>
+            </div>
+            <button class="start-btn" id="bulk-start" onclick="startBulk()">Start Verification</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-bar hidden" id="bulk-stats">
+            <div class="stat-pill"><span class="stat-num green" id="bs-valid">0</span><span class="stat-txt">Valid</span></div>
+            <div class="stat-pill"><span class="stat-num red" id="bs-invalid">0</span><span class="stat-txt">Invalid</span></div>
+            <div class="stat-pill"><span class="stat-num amber" id="bs-catchall">0</span><span class="stat-txt">Catch-All</span></div>
+            <div class="stat-pill"><span class="stat-num grey" id="bs-remaining">0</span><span class="stat-txt">Remaining</span></div>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-wrap" id="bulk-progress">
+            <div class="progress-bar"><div class="progress-fill" id="bulk-prog-fill" style="width:0%"></div></div>
+            <div class="progress-text" id="bulk-prog-text">0 / 0 processed</div>
+        </div>
+
+        <!-- Live results table -->
+        <div class="live-table-wrap hidden" id="bulk-table">
+            <table class="live-table">
+                <thead><tr><th>Email</th><th>Status</th><th>Method</th><th>Time</th></tr></thead>
+                <tbody id="bulk-tbody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- BYOK Panel -->
+<div class="byok-bg" id="byok-bg" onclick="closeBYOK()"></div>
+<div class="byok-panel" id="byok-panel">
+    <button class="byok-close" onclick="closeBYOK()">&times;</button>
+    <div class="byok-title">API Key Settings</div>
+    <div class="byok-sub">Add your own API keys to unlock paid verification layers and remove daily limits.</div>
+    <div class="byok-group"><div class="byok-label">MailTesterNinja</div><div class="byok-row"><input class="byok-input" id="byok-mtn" placeholder="sub_xxxx..."><button class="byok-test" onclick="testKey('mailtesterninja','byok-mtn',this)">Test</button></div></div>
+    <div class="byok-group"><div class="byok-label">MillionVerifier</div><div class="byok-row"><input class="byok-input" id="byok-mv" placeholder="API key..."><button class="byok-test" onclick="testKey('millionverifier','byok-mv',this)">Test</button></div></div>
+    <div class="byok-group"><div class="byok-label">BounceBan</div><div class="byok-row"><input class="byok-input" id="byok-bb" placeholder="API key..."><button class="byok-test" onclick="testKey('bounceban','byok-bb',this)">Test</button></div></div>
+    <div class="byok-group"><div class="byok-label">BlitzAPI</div><div class="byok-row"><input class="byok-input" id="byok-blitz" placeholder="blitz-xxxx..."><button class="byok-test" onclick="testKey('blitzapi','byok-blitz',this)">Test</button></div></div>
+    <button class="byok-save" onclick="saveBYOK()">Save Keys</button>
+</div>
+
+<script>
+let currentPage = 'verify';
+let byokKeys = JSON.parse(localStorage.getItem('emailkit_byok') || '{}');
+let limits = { verify_remaining: 10, find_remaining: 5 };
+let currentJobId = null;
+let bulkFile = null;
+let bulkStats = { valid: 0, invalid: 0, catch_all: 0, unknown: 0, total: 0, processed: 0 };
+
+loadBYOKFields();
+fetchLimits();
+
+// --- Navigation ---
+function switchPage(page) {
+    currentPage = page;
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('nav-' + page).classList.add('active');
+    document.getElementById('page-verify').classList.toggle('hidden', page !== 'verify');
+    document.getElementById('page-find').classList.toggle('hidden', page !== 'find');
+    document.getElementById('page-bulk').classList.toggle('hidden', page !== 'bulk');
+}
+
+// --- Headers ---
+function getHeaders() {
+    const h = { 'Content-Type': 'application/json' };
+    if (byokKeys.mtn) h['X-MTN-Key'] = byokKeys.mtn;
+    if (byokKeys.mv) h['X-MV-Key'] = byokKeys.mv;
+    if (byokKeys.bb) h['X-BB-Key'] = byokKeys.bb;
+    if (byokKeys.blitz) h['X-Blitz-Key'] = byokKeys.blitz;
+    return h;
+}
+function getByokOnly() {
+    const h = {};
+    if (byokKeys.mtn) h['X-MTN-Key'] = byokKeys.mtn;
+    if (byokKeys.mv) h['X-MV-Key'] = byokKeys.mv;
+    if (byokKeys.bb) h['X-BB-Key'] = byokKeys.bb;
+    if (byokKeys.blitz) h['X-Blitz-Key'] = byokKeys.blitz;
+    return h;
+}
+
+// --- Single Verify ---
+async function doVerify() {
+    const email = document.getElementById('v-email').value.trim();
+    if (!email) return;
+    const btn = document.getElementById('v-btn');
+    btn.disabled = true; btn.innerHTML = '<span class="spinner"></span>';
+
+    const el = document.getElementById('v-result');
+    el.className = 'result-card show';
+    el.innerHTML = '<div style="padding:20px;text-align:center;color:#aaa;">Verifying...</div>';
+
+    try {
+        const resp = await fetch('/api/verify', { method:'POST', headers:getHeaders(), body:JSON.stringify({email}) });
+        const d = await resp.json();
+        if (d.error) { el.innerHTML = `<div style="padding:16px;color:#dc2626;">${d.error}</div>`; }
+        else { renderVerifyResult(el, d); }
+        fetchLimits();
+    } catch(e) { el.innerHTML = '<div style="padding:16px;color:#dc2626;">Network error</div>'; }
+    btn.disabled = false; btn.textContent = 'Verify';
+}
+
+function renderVerifyResult(el, d) {
+    const s = d.status;
+    const labels = { valid:'Valid', invalid:'Invalid', catch_all:'Catch-All', unknown:'Unknown' };
+    const method = d.provider === 'Microsoft 365' ? 'Microsoft 365' : d.provider === 'Google Workspace' ? 'Google Workspace' : 'SMTP Probe';
+    el.innerHTML = `
+        <div class="rc-header ${s}"><div class="rc-dot ${s}"></div><div class="rc-label ${s}">${labels[s]||s}</div></div>
+        <div class="rc-row"><span class="rc-row-k">Email</span><span class="rc-row-v mono">${d.email}</span></div>
+        <div class="rc-row"><span class="rc-row-k">Provider</span><span class="rc-row-v">${d.provider}</span></div>
+        <div class="rc-row"><span class="rc-row-k">Catch-all</span><span class="rc-row-v">${d.catch_all?'Yes':'No'}</span></div>
+        <div class="rc-row"><span class="rc-row-k">Time</span><span class="rc-row-v">${d.time}s</span></div>`;
+}
+
+// --- Single Find ---
+async function doFind() {
+    const first = document.getElementById('f-first').value.trim();
+    const last = document.getElementById('f-last').value.trim();
+    const domain = document.getElementById('f-domain').value.trim();
+    if (!first || !last || !domain) return;
+
+    const btn = document.getElementById('f-btn');
+    btn.disabled = true; btn.innerHTML = '<span class="spinner"></span> Finding...';
+
+    const el = document.getElementById('f-result');
+    el.className = 'result-card show';
+    el.innerHTML = '<div style="padding:20px;text-align:center;color:#aaa;">Searching...</div>';
+
+    try {
+        const resp = await fetch('/api/find', { method:'POST', headers:getHeaders(), body:JSON.stringify({first_name:first,last_name:last,domain}) });
+        const d = await resp.json();
+        if (d.error) { el.innerHTML = `<div style="padding:16px;color:#dc2626;">${d.error}</div>`; }
+        else { renderFindResult(el, d); }
+        fetchLimits();
+    } catch(e) { el.innerHTML = '<div style="padding:16px;color:#dc2626;">Network error</div>'; }
+    btn.disabled = false; btn.textContent = 'Find Email';
+}
+
+function renderFindResult(el, d) {
+    const s = d.status;
+    const labels = { valid:'Valid', catch_all:'Catch-All', not_found:'Not Found' };
+    if (s === 'not_found') {
+        el.innerHTML = `<div class="rc-header not_found"><div class="rc-dot not_found"></div><div class="rc-label not_found">Not Found</div></div>
+            <div class="rc-row"><span class="rc-row-k">Time</span><span class="rc-row-v">${d.time}s</span></div>`;
+    } else {
+        el.innerHTML = `<div class="rc-header ${s}"><div class="rc-dot ${s}"></div><div class="rc-label ${s}">${labels[s]||s}</div></div>
+            <div class="rc-row"><span class="rc-row-k">Email</span><span class="rc-row-v mono">${d.email}</span></div>
+            <div class="rc-row"><span class="rc-row-k">Pattern</span><span class="rc-row-v">${d.pattern}</span></div>
+            <div class="rc-row"><span class="rc-row-k">Time</span><span class="rc-row-v">${d.time}s</span></div>`;
+    }
+}
+
+// --- Bulk ---
+function toggleBulkPaste() {
+    document.getElementById('bulk-paste-area').classList.toggle('show');
+}
+
+function handleBulkFile(input) {
+    const file = input.files[0];
+    if (!file) return;
+    bulkFile = file;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+        const headers = e.target.result.split('\n')[0].split(',').map(h => h.trim().replace(/^"|"$/g,''));
+        const sel = document.getElementById('bulk-col-select');
+        sel.innerHTML = headers.map(h => `<option value="${h}">${h}</option>`).join('');
+        const idx = headers.findIndex(h => h.toLowerCase().includes('email'));
+        if (idx >= 0) sel.selectedIndex = idx;
+        document.getElementById('bulk-col-row').classList.remove('hidden');
+    };
+    reader.readAsText(file);
+}
+
+async function startBulk() {
+    const btn = document.getElementById('bulk-start');
+    btn.disabled = true; btn.innerHTML = '<span class="spinner"></span> Processing...';
+
+    bulkStats = { valid:0, invalid:0, catch_all:0, unknown:0, total:0, processed:0 };
+    document.getElementById('bulk-tbody').innerHTML = '';
+    document.getElementById('bulk-stats').classList.remove('hidden');
+    document.getElementById('bulk-table').classList.remove('hidden');
+    document.getElementById('bulk-progress').classList.add('show');
+
+    let resp;
+    const pasteText = document.getElementById('bulk-paste').value.trim();
+
+    if (pasteText) {
+        const emails = pasteText.split('\n').map(e=>e.trim()).filter(e=>e);
+        resp = await fetch('/api/verify/bulk', { method:'POST', headers:getHeaders(), body:JSON.stringify({emails}) });
+    } else if (bulkFile) {
+        const fd = new FormData();
+        fd.append('file', bulkFile);
+        fd.append('email_column', document.getElementById('bulk-col-select').value);
+        resp = await fetch('/api/verify/bulk', { method:'POST', headers:getByokOnly(), body:fd });
+    } else {
+        btn.disabled = false; btn.textContent = 'Start Verification'; return;
+    }
+
+    const data = await resp.json();
+    if (data.error) { alert(data.error); btn.disabled=false; btn.textContent='Start Verification'; return; }
+
+    bulkStats.total = data.total;
+    currentJobId = data.job_id;
+    document.getElementById('bs-remaining').textContent = data.total;
+
+    const source = new EventSource(`/api/progress/${data.job_id}`);
+    source.onmessage = (e) => {
+        const d = JSON.parse(e.data);
+        d.results.forEach(r => {
+            bulkStats.processed++;
+            if (r.status==='valid') bulkStats.valid++;
+            else if (r.status==='invalid') bulkStats.invalid++;
+            else if (r.status==='catch_all') bulkStats.catch_all++;
+            else bulkStats.unknown++;
+            addBulkRow(r);
+        });
+        updateBulkUI();
+        if (d.status === 'done') {
+            source.close();
+            btn.disabled = false; btn.textContent = 'Start Verification';
+            document.getElementById('bulk-download').classList.remove('hidden');
+            fetchLimits();
+        }
+    };
+    source.onerror = () => { source.close(); btn.disabled=false; btn.textContent='Start Verification'; };
+}
+
+function addBulkRow(r) {
+    const tbody = document.getElementById('bulk-tbody');
+    const tr = document.createElement('tr');
+    const method = r.provider==='Microsoft 365' ? 'Microsoft 365' : r.provider==='Google Workspace' ? 'Google Workspace' : 'SMTP Probe';
+    tr.innerHTML = `<td class="email-cell">${r.email}</td><td><span class="badge ${r.status}">${r.status==='catch_all'?'CATCH-ALL':r.status.toUpperCase()}</span></td><td class="method-cell">${method}</td><td class="time-cell">${r.time}s</td>`;
+    if (tbody.firstChild) tbody.insertBefore(tr, tbody.firstChild);
+    else tbody.appendChild(tr);
+}
+
+function updateBulkUI() {
+    document.getElementById('bs-valid').textContent = bulkStats.valid.toLocaleString();
+    document.getElementById('bs-invalid').textContent = bulkStats.invalid.toLocaleString();
+    document.getElementById('bs-catchall').textContent = bulkStats.catch_all.toLocaleString();
+    document.getElementById('bs-remaining').textContent = Math.max(0, bulkStats.total - bulkStats.processed).toLocaleString();
+    const pct = bulkStats.total > 0 ? Math.round((bulkStats.processed/bulkStats.total)*100) : 0;
+    document.getElementById('bulk-prog-fill').style.width = pct+'%';
+    document.getElementById('bulk-prog-text').textContent = `${bulkStats.processed.toLocaleString()} / ${bulkStats.total.toLocaleString()} processed`;
+}
+
+function downloadResults() { if (currentJobId) window.location.href = `/api/download/${currentJobId}`; }
+
+// --- Rate limits ---
+async function fetchLimits() {
+    try { const r = await fetch('/api/limits'); limits = await r.json(); } catch{}
+    const hasByok = byokKeys.mtn||byokKeys.mv||byokKeys.bb||byokKeys.blitz;
+    const vt = hasByok ? 'Unlimited (BYOK)' : `${limits.verify_remaining} of 10 free verifications remaining`;
+    const ft = hasByok ? 'Unlimited (BYOK)' : `${limits.find_remaining} of 5 free lookups remaining`;
+    document.getElementById('v-counter').textContent = vt;
+    document.getElementById('f-counter').textContent = ft;
+}
+
+// --- BYOK ---
+function openBYOK() { document.getElementById('byok-bg').classList.add('open'); document.getElementById('byok-panel').classList.add('open'); }
+function closeBYOK() { document.getElementById('byok-bg').classList.remove('open'); document.getElementById('byok-panel').classList.remove('open'); }
+function saveBYOK() {
+    byokKeys = { mtn:document.getElementById('byok-mtn').value.trim(), mv:document.getElementById('byok-mv').value.trim(), bb:document.getElementById('byok-bb').value.trim(), blitz:document.getElementById('byok-blitz').value.trim() };
+    localStorage.setItem('emailkit_byok', JSON.stringify(byokKeys));
+    closeBYOK(); fetchLimits();
+}
+function loadBYOKFields() {
+    document.getElementById('byok-mtn').value=byokKeys.mtn||'';
+    document.getElementById('byok-mv').value=byokKeys.mv||'';
+    document.getElementById('byok-bb').value=byokKeys.bb||'';
+    document.getElementById('byok-blitz').value=byokKeys.blitz||'';
+}
+async function testKey(provider, inputId, btn) {
+    const key = document.getElementById(inputId).value.trim();
+    if (!key) return;
+    btn.textContent='...'; btn.className='byok-test';
+    try {
+        const r = await fetch('/api/test-key', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({provider,key}) });
+        const d = await r.json();
+        btn.textContent = d.valid?'Pass':'Fail';
+        btn.classList.add(d.valid?'pass':'fail');
+    } catch { btn.textContent='Fail'; btn.classList.add('fail'); }
+}
+
+// --- Drag & drop ---
+document.querySelectorAll('.upload-drop').forEach(z => {
+    z.addEventListener('dragover', e => { e.preventDefault(); z.classList.add('dragover'); });
+    z.addEventListener('dragleave', () => z.classList.remove('dragover'));
+    z.addEventListener('drop', e => {
+        e.preventDefault(); z.classList.remove('dragover');
+        const f = e.dataTransfer.files[0]; if (!f) return;
+        const input = z.querySelector('input[type=file]');
+        const dt = new DataTransfer(); dt.items.add(f); input.files = dt.files;
+        input.dispatchEvent(new Event('change'));
+    });
+});
+</script>
+</body>
+</html>

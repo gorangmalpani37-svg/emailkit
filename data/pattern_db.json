@@ -1,0 +1,9067 @@
+{
+  "mars.media": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "21six.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "auctusagency.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "brightvision.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "thewindersgroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "purplegator.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "moodive.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "123internet.agency": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "martal.ca": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mentalworks.fr": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "appaspect.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ooptimo.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "i-midastouch.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "blusharkdigital.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "focuslab.agency": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "eliftech.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "algebradigital.co.uk": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "seamgen.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "techtic.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "impressicodigital.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rubicon-world.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "theswarm.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "jamloop.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "optimisemedia.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "wearebluemeta.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "inflexion-point.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "artilab.pro": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "journey.travel": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "webski.com.au": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ctidigital.com": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "quantikal.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dolead.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ramotion.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "soapmedia.co.uk": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nickersoncos.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "aglowiditsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "q-online.co.uk": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mosaicdigitalmedia.co.uk": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "gowebagency.pt": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jumpfactor.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "netally.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "transiris.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ledgerbennett.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "digitalauthority.me": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "huble.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "accessdevelopment.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "promwad.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "milesweb.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "smartbugmedia.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "accedia.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "folloagency.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mobilunity.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "myadvice.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "valuecoders.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "demandzen.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "go2partners.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tradepending.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "e-goi.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "onenorth.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ncube.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "consultwebs.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "technobase.in": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "retrostylegames.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "redegal.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "gm2dev.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hacken.io": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "rdstation.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "clustox.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mrm.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "spscommerce.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "brunnerworks.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "copperdigital.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "selleo.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "convergemarketing.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bluelabellabs.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cayk.ca": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "phase3mc.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "brandsensations.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "growwithimg.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aunica.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vayuz.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "flipsidegroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "9yardsglobal.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "citypress.co.uk": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "credencys.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ubiweb.ca": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "digitalturbine.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "provistechnologies.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "thesearchagency.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "treefrog.ca": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bruceclay.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hurra.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bluebash.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "unifiedinfotech.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "digitalsilk.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "aarki.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dropsolid.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "quattro.co.uk": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "weassemble.team": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "lemonlight.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vardot.com": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "celadonsoft.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "seoworks.co.uk": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "platform81.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "focaloid.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "glazedigital.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "akveo.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "synolia.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fullfunnel.co": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "brewinteractive.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "onigroupglobal.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "phoenixinnovate.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "silverbean.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bitly.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "kkbc.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "digital-clarity.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thriveagency.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "wearearise.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "thundertech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "alphabold.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "applify.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "spinutech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "teamlewis.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kitrum.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "avidlyagency.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dashdevs.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nbs-us.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "soft-industry.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "xbyte.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "noltic.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "usaii.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "anglepoint.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "eyconis.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "embroker.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "houndry.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "eneusenergy.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "colibrigroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cixhealth.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tellycom.com.br": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "experiencecaps.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "resixperts.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "version1.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "imsa.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "astro.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "northernpartners.net": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "preoncology.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "silverlionfarms.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "treetop.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "smartsheet.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "fivetran.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "birdeye.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "checkr.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "inovalon.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "wiz.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "instructure.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "xero.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "monday.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "optimizely.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "globalrelay.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "liferay.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vastdata.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "lucid.co": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "procore.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tricentis.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "viavisolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cyberark.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "asana.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pinterest.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "quest.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ramp.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "g2.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ft.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "healthedge.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "employbridge.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sbs-software.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "infoblox.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "chamberlain.edu": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "verifone.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "github.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pacelabs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wellington.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "phreesia.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "associatedbank.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "adtalem.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sprinklr.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ntst.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ansira.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "claritev.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "medallia.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rci.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "dropbox.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "envestnet.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "alliancebernstein.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "apexfintechsolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ideas.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "barracuda.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "willscot.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "lumeris.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "lyft.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vertafore.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "reyrey.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "gusto.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "zelis.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "alteryx.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "liveramp.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nwn.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "natera.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "qlik.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "medusind.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vizientinc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "griddynamics.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hackerrank.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sentinelone.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ncino.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "insurity.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pagerduty.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cloudmed.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "verizonconnect.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "netcorecloud.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "qualifacts.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "unity.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ghx.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "altair.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "affirm.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cengagegroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "acs.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "modeln.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "teverra.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "reell.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mymemberinsurance.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mathschool.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "batex-group.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "clemtechllc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "oxfordhouse.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "echonous.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "telcyte.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "alacritysolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "paktech-opi.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "valuationplus.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "blackberryfarm.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "stonebriarcollection.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "prairiecommunitybank.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hrfoodbank.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "max-ssm.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "edibel.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "suppliergateway.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "altenloh.us": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nuvitalelife.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "newhorizon5.com": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mortadellahead.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "lifetimehealthgroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "appliedcax.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bogart.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "myteeproducts.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mbihs.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tech-core.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "slyce.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "united-commerce-solutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mgrimaldi.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "lastingmark.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "glw-forwarding.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "birdrock.group": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "walzonprep.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "satelliteindustries.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "themls.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "uppco.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bianchiconsultants.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nira.realtor": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "fivestartech.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "alcoholpolicy.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ninavsqz.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mysolutionsource.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "edforop.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ktgsoftware.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "red-rochester.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hssstaffing.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dijlaham.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "chicagotoothfairy.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "pepsico.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "frontiersurfaces.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "sgatalent.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "machintel.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "goldenstatemh.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "primis-talent.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cvgsonline.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "zoetis.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "caldera.co.uk": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "newbrain.bio": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "t-mobile.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "interofficend.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "countryrisksolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bendbioscience.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "proofpoint.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "food52.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "heidrick.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "inkspotsonline.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cmp.jobs": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rfdyn.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "stonehillinnovation.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mckinsey.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "randstad.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "delta.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "summit-flooring.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "supplynetsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ford.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "lero.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "intuit.com": {
+    "pattern": "first_last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "globodent.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tinapauluskrause.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "worxsitehr.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "auguryit.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "businessinsurance.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "beanstalkacademy.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "clemente-associates.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "pipconsultinggroup.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "enhancedds.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ifc.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "eastcoastmetals.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "corescaffold.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "arundelenterprises.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "dulcich.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "narrowgate.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "krisslawatlantic.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "wilsonhr.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "americansforfairtreatment.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "colorado.edu": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "upwork.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "theconnectedhive.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "fullbeaker.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "appian.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "whosmailingwhat.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "corticacare.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "norrellconstruction.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "codal.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hertz.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "teamintegral.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "socradar.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "spanglishmovies.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "theinfluencer.marketing": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "audible.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "movementbank.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hispanicmarketsolution.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "caliber.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hpcfire.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kpfb.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sandiegofamilycircle.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "timeproofusa.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "lower.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "havarti-risk.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kraken.tech": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "revlon.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "reliabilityx.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "praan.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "corporatesolutionstech.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "1871.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "familylifequote.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ups.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hireclarity.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "careaxis.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "victra.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "brooksideus.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "iomovo.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "securin.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "oaklandballers.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "somneesleep.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "talosmgt.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "harborcompliance.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bradfordhealth.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "convergent-rnr.com": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bryj.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "myworkchoice.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pai3.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "booking.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cvcmedicine.com": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "joineao.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cronoslabs.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "foresight.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "chargebacks911.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "atlasacq.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "empireholdings.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "osbornewood.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "teamrecovery.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "experins.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hservinc.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "abacusbooks.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "iqgovsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "poweredbyelevation.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "konovo.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "paravinemarketing.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "247hotels.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "intermarkgroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "luminexagroup.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "truewerk.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "aerolab.vc": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cloud.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "fgcplus.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "goenergistics.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "orangemktgroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pdchc.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cfsolutionsny.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "matbock.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "addepar.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "b2idigital.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cxtsoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "rsasolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "king-insurance.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "emids.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "suny.edu": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ataamerica.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nmrk.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "suncountry.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "warriorisland.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "consummatetechnologies.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mgmoving.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "uns.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "livetinted.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "armstrongtransport.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rocketmortgage.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "swissfinity-group.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "themaxfoundation.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "yupro.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kimcorealty.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "dynastyfinancialpartners.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "sagerx.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "revenuegc.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "moralesgroup.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vlses.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "atlantichomerestoration.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "l2construction.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tealhq.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "chief.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "dalecarnegie.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dcthesnapper.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "directclaimsmg.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "customboxesandpackaging.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "newschools.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "laiturnerlaw.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "altoira.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "withrossgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "proofoftalent.co": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cctech.co.in": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "anesthesiaoperationsconsultants.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "calmwave.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "it-capital.com.mx": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "gulfstream.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "advertisemint.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "jordanandassociates.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tigerenterprises.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "elkgrovesoccer.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "clynk.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "energispot.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cybertrainingpro.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "inchargeus.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "greatplacetowork.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hummingbirdre.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "paveamerica.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "elitercc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "grail.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "humaxa.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "maginative.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "neogrid.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "visasint.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cornerstoneondemand.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hedonia.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "sustainrng.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "goodsamservices.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ronsmithandassociates.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "scmaincorporated.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "gunner.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "georgianurses.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "buraqhr.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "infinite-staffing.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "7compression.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "guestcentric.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "jtpsearch.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "freightninja.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ustechsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "vetio.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "eolianvr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "maiplacement.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "commvault.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "wsma.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ndcdrug.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jlgarchitects.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dayonesolutions.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "girlscoutsgcnwi.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ardentmills.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "compactorrentalsofamerica.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mkteam.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "arvinyl.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sssand.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stratos-solutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cmeec.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stocktonfoodbank.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "lite-check.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "holland-lr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "altamirarecovery.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "encipher.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "thearccaddobossier.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mccallbrandadvisors.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hti-ny.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "callasmilano.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nesdec.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "environova.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sportsandentertainmenttravel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ernestready.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cityfurniture.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "moodywilliams.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "directcare.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "pro-craftbuilders.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hbanet.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "weintekusa.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jandlmarketing.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tuckerco.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jeffreyagency.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jdbyytt.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ilsteam.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "asherstrategies.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "apluspeople.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thebocaraton.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ac-mn.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thecafe.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "sihb.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "aquamembranes.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "careisourculture.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "corenology.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "servicerestoration.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "knighthawk.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dwl-usa.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "premierworkspaces.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "paulmurphyassociates.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "accountantsone.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "elitecapadvisors.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "shipmercury.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "akoya.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fortispaypro.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "shavitzgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "risingtidesales.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "usherwood.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "labthinkinternational.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nelsoncontrols.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bobabeverage.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "super7.com.br": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "clearskyhealth.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aplustree.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rufflebutts.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "manhattanbridgecapital.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nabprop.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ludwigcomputing.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "drachmanco.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "telumcorp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "local-md.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ttiofusa.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "arbor.bio": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "spgsecure.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tgs.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "iahss.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "collabrios.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sheetmetalwerks.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "waddellgrp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "millroaddairy.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "virtualremotepartner.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "teamwireless.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "world50.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "condux.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "kosmomachine.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sssolutions.us.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "amp.com.au": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bachamp.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "americandisabilityrights.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tianchengusa.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ncaglobal.us": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "girlswithimpact.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "theheadhunter.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "theatlantic.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "gatesfoundation.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tablegroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "joinpavilion.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "polishedinteractions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rxr.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tkelevator.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "chegg.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ingeniousc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "azamwholesale.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "usare.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ceozones.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "meow.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kornferry.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hollidayshoppingcenter.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fisherofmenretained.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "united.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "digitalxforce.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "on3.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cmind-ai.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hedgenova.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "clumgroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "goodwin-co.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "samsaravision.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "myplaceselfstorage.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pion-inc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "quasarrealestate.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "limitlesssolar.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pikmykid.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "marketing-immersion.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "empirestreetrealty.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nice.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ems-ir.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "landwin.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ruskat.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "teamsparq.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "citizensforfreeenterprise.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "medtronic.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "stagesco.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nxndata.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "compliancecow.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "platinumcommercialnyc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "businessallianceinc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "accountabilityinc.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ciso.inc": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cannonballmoments.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "woodruffcenter.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "discovermaestro.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "yeagersconsulting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sharecal.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bayesinvest.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "careertruth.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "simcoservices.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "theacademyway.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stringershub.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ramblermentalhealth.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hycu.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "atlantispartners.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "decarbsummits.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ndiof.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "opticwise.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cio-ventures.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "thehigherteam.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "medixigroup.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ibroof.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hardscope.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "deluxehcg.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gacsol.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "zeni.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "buildready.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ozarke.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "chenmed.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "endeavor-energy.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "worldlacrosse.sport": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kaiko.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "elicitinginsights.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "langdontactical.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bigbenmedical.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nowlogy.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "werecyclesolar.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hayselectrical.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aboutfacemodels.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "eventbrowse.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "aisleai.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tungstenparts.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bluestonemd.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "swisswatchexpo.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mouse.org": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "milbankre.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "connect2investors.club": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "omnisciusconsulting.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "jspmreps.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "careerxpl.life": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "marengotx.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "otovo.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "qaelonmedical.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "crewnetwork.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "reliablewireline.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "riger.us": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "yeladis.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dominos.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "harristeeter.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "dxainvest.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "fosterusa.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "safercbdwholesale.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "granutra.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "truit.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ciminelli.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "quickbeamllc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rainstarmarketing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "reedsinc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "legal-innovators.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bm.services": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "digital.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "goatbytes.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "stackmatix.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "recurrent.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sawyerislandconsulting.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "connectncareaba.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "merehead.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "terramanta.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "motionsafe.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rubiconbakers.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wisccc.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "greaterbrownsville.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "fractionalexecutivesolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "astrobotic.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mastercard.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "theahsg.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "htaeco.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "suarx-rph-solutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wwex.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bpioutdoors.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "maryhaven.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "resmed.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "alitheon.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "neueurban.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "encompass.tv": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "its-control.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vedereventures.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "elfreyaviation.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "schwab.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vortexlegal.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bibett.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ussitework.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "aafederation.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "solidaire.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "optum.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "telarus.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sehllc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bareburger.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "powersustainable.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "encorehcs.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cthermal.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "diligentusa.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "geniusmesh.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "apiarymedical.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "newprofit.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "edrivenstudios.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "onerealmortgage.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "wallaceproperties.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "seabreezemgmt.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "perlick.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "regenomedix.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "opticalabs.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "whataburger.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pctfcu.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "membersonlyprocessing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fifthstreetgaming.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "buildgc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "patientpoint.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "character.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "locationsmi.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "goodwininsuranceadvisors.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "woofgangbakery.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "johnsnowlabs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pacificacontinental.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cognitus.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "5x5tele.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "medtigo.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mcelwainind.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nextray.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "anatta.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "socardiology.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "poliigon.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aiandyou.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "klearlink.us": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "disabilityrightsca.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sonderhospice.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "avibra.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "climatecollective.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "infinite.dev": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "expeditions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hubbellrealty.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "goodtechadvisory.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "side.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cerevance.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "encore-se.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tenthousandvillages.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "diamondtouchsecurity.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "casago.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "solix.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "harrisongraysearch.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "idcintl.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "erm.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gibsonhospital.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "visiondataanalytics.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "refcomputer.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "redsson.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "revyse.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "subdiagonal.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "taptalent.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "5eanalytics.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dimensionlabs.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "4vservices.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "scalesology.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "rexgen.co.kr": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "selectfi.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "fastdata.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "conversioniq.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "myrestica.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "i11labs.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bolthc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "zeetapro.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "valuelever.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "bayardbradford.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "capex.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "intelligentai.co.uk": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kinisosoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "foodgraph.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "teqdata.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "arbitek.it": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "romify.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "d2dconsulting.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "comfortliv.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "riskseal.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "inteedo.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "freightscience.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "exponential-tech.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hubflo.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "zirastech.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "whitewinginsurance.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cxponent.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tri-pod.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nextbridgesystem.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "brainforge.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "optingo.eu": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "oktorocket.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "perryman-sw.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "thesssolutions.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "getguardian.tech": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "proptechvision.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "joincollectiveos.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "epikar.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "palomarr.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "universeit.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nsmart.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mountainpoint.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "business411.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "inventivtechnology.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "videal.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tensoft.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "creativo.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ronsystech.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "controlqore.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rekalibrate.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "aescripts.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "zybertech.co": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "flowlie.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "itxlatam.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "eixsys.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "volomagis.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "areal.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hegemonicinc.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "core2x.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "onpoint.to": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dkomplex.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ctela.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "infomarines.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "szns.solutions": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "polluxcs.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "pixafy.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "perfectclicks.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cedona.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "databuddies.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "casemanager.biz": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "seriousdevelopment.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "giftysolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "traknprotect.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "vibeia.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "lhpeurope.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "milestonezero.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kreativecoretech.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "endlesscommerce.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "kmrgfederal.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "xeetek.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ek-associates.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "paratussystems.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "evrange.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ees-net.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "duanex.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mudstack.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "aggielandsoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "scenera.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "supermemory.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "earndlt.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "technoviz.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "parkloyalty.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "softcapture-usa.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "zinc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "dsc-usa.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "certemy.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pvml.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "access-data.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "servertechsolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "swipetrack.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "auctic.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "corsosystems.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "intercax.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "macrotekservices.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "virtualvisions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cogniai.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "optimalanswers.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "provensoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "twgroup.cl": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "emergencynetworking.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "expertek.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "scmple.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "wavereaction.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "zimcode.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "getdashfuel.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "optikka.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "appicsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "echoiq.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kodella.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "gravitate.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "gridsglobal-detailing.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "delta1.tech": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "threepointturn.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "productgenius.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "infocorvus.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "prisallc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "conferrasoft.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cipreporting.com": {
+    "pattern": "first.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "clarkstech.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "erabia.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "getwizer.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "baer-consulting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "neuriot.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "vaske-it.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rocketgraph.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "argentasoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "xsysinc.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "7tech.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "acuspray.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "credacc.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "takum.co": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tricyclemarketing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "benzait.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "signalmash.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "qinfosys.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hugeitsolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "healthcareinfotech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "noorai.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "imagescape.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "asdf.id": {
+    "pattern": "first.last",
+    "confirmed": 4,
+    "catch_all": false
+  },
+  "binarystar.biz": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tslinc.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "klientotech.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "kaloncreative.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "cirrus-link.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "valisinsights.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "epigrowth.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "plura.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "lumationservices.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "spacenos.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "leanafy.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "predisys.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nebula.al": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "softwaresmith.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "kncss.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ethany.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "artusai.co": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "celeritasai.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "proselitegroup.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "eprecisio.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "sbullet.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "finnlysport.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "vanndata.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "informationofficer.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "accylerate.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "hal8.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "sharpnotions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "greyridge.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "frizb.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "flxai.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "openmeasures.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cloudzeninnovations.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "aperturesg.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "jeda.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "spokes-network.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "fulltiltdata.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "works-hub.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "prestigecomputersolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "erikssonsoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "breathe-ev.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "adept-techsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "harvest-ai.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "recombo.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "amer.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "martexsoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "precisionproof.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ivytek.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "heartlandtechnology.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "levridge.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "privateerit.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ohm.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "buildux.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "saxonypartners.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "arktecq-global.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "paytestlab.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "analyticfolk.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "thepause.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "platinumriverinnovations.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "acmelabs.xyz": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "arrowebs.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ethicscode.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "theimpact.team": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cogentsolutions.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "fybr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ambientclinical.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "redchirp.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "enabler.company": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "360s2g.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "knowledge-pillars.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "toplineresults.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "accuvia.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "issvalue.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "luxesoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "auxano.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "heyyou.health": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "totalcollectr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "relapath.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "insttantt.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "railvision.ca": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "localfoodmarketplace.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "enterprisecoretech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "waffle-labs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "velocitipm.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "engagenest.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "helloabra.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "aminian.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "i2kconnect.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cardinalhq.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mindparcs.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "dms-systems.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ina-solutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "walo.us": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nhrg.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ranes.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "carteblanche.tech": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "unveil.health": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "snap.tech": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "scarpettagroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "advancedmetrics.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "itmiracle.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ascentiant.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "prometheanssi.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kevadiya.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "concept2completion.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cobbsystemsgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "x-centric.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "syncwise.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kana.systems": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "infuzion.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "simplex.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "gototags.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "quanti.llc": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nthdegree.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "crctech.lv": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "revivaltechnology.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "shiftnex.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "infusionsols.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rockitwomen.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "solveforce.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "thesistech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "badvr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "smartresponsetech.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "darpa.mil": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "findevor.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "syntrixconsulting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tenacity-solutions.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ctitechnicalservices.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "libertyfoxtech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "oaken.ag": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ipoint-tech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "softwareontheroad.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "zala.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "fishingchaos.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "techmedology.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "elegantts.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "integrinn.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "veracitytech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "autounify.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "amprg.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "reconess.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "pcapps.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "syscon-intl.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "speakin.mobi": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "utillico.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "grepr.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "thirddimension.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bluetread.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "casentric.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "healthfocus.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nellcom.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "novira.tech": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ameritrust.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "comdyn.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "arrayworks.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ten2eleven.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mspcfo.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jeevaysoft.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hyopsys.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "heunets.com": {
+    "pattern": "f.last",
+    "confirmed": 3,
+    "catch_all": false
+  },
+  "qualapps.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "flex-metrics.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "emeraldsolutions.tech": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "gulfcoastsoftware.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "myagdata.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "techniecode.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "while1.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "capglobal.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "psritech.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "metamorsys.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cssconsulting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "linentech.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "omniteq.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "acesmedical.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "rate-fast.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "advanceware.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "speechicon.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "collinear.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mahaloukuleles.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "restyn.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "ditracorp.com": {
+    "pattern": "f.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "slingshotpharma.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sharpermms.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "dashline.tech": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "goldtechservices.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ticsecure.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "taptaptechnologies.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "craftxlogic.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "omegasolutions.fr": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "logikality.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ssgnet.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "xpertech.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pawpartner.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "crowdplat.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "skyhoptechnologies.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "bondware.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "unnanu.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "clearlaunch.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "yempover.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pull.systems": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "nuqode.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vocxihealth.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kaaspro.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ourfreedom.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "incom-tech.net": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "zactra.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "atomadvantage.ai": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "glengordonmanor.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "opexengine.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "awecom.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "american-autonomy.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "steame.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "brightstarcare.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "tcmco.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bridgeinnovate.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "clubster.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "codegig.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tharseoit.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "varcsolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "touchstoneelectric.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "itgnow.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "xterrawetsuits.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "reliableengsrv.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pdtdental.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "primevacations.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "georgiawatertanks.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nfiempire.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "lsm.works": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sodexis.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "americankidssports.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ethosequipment.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "allstate.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "infinitylandservices.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sawhorsela.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hillside.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rrengineers.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ewme.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "murphyepson.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fundloans.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "remedialinfotech.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "txnwireless.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "myron.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "daikincomfort.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "weicherthsv.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "advancedturbinesupport.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "corps-solutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gritvirtual.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "northtexastrailers.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "levifi.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "campbowwow.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "canvasmeetings.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "trinitybuilds.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kellymitchell.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "timberindustries.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "blendb2b.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gothamcapitalfunding.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tengoldenrules.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "floorcoveringsinternational.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "lifehealthcorp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cleartoclose.mortgage": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cenveo.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "techedproductions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "taniscomm.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fittingscollection.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "identiphoto.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "intelligenesisllc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "haydenbeverage.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mobiledrill.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "trehel.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "electivestaffing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "axlora.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "technolex.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "elementsofplace.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "verbero.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "convergehospitality.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "richmondbrothers.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "agildx.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "motionmn.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dcmachine.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "thetridentsolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "prostar.us": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "total-event.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "getaccessplus.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "payrollvault.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "motivationexcellence.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tomeygroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "peachcobblerfactory.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "allfloridapersonnel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wynnconsultinggroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cciustn.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "orbincontracting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "innovativelg.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "greensixsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "alfieridigital.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "reliablenetworksolutionsllc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "acc-construction.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "uflp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "adalberto.pt": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "businessfurniture.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "icstechnologysolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dermaconcepts.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "axadcapital.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "northendteleservices.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sunwestpr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pridestaff.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "grupo-giga.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "argolf.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "puroclean.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "widmerinteriors.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nnroad.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wecleanlouisville.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jdhteam.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "summit-mortgage.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sustainablebotanicals.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "greenclean-solar.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nvision360.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "icstrategies.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "opifexenterprises.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "realestateprosfl.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "wiers.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "heartland.us": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mcnultydesign.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hrannieconsulting.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "thebalcerzakgroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nostaticav.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "livindy.co": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "iesbuy.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "elementsiv.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "davidduford.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "smithpublicity.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pridemetals.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wholesalewarranties.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "encoreofs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mjdirectplacementsrvs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "newcomglobal.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ccbtechnology.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mascotmedia.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mckinley.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "intellectechs.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thefoodbankdayton.org": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "funkychunky.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "marketamerica.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "silverstarprotection.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "businessconnectworld.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cisus.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kairosappraisal.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "armorindustrialservices.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "columbiatechcenter.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kpostcompany.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cloudtalkusa.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ajrhem.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "srteam-inc.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ansolinc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "graytier.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "betravingknows.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "remaxactionfirst.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "themsrgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "teamlogicit.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "619it.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tigerbiosciences.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ktdplus.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "blmech.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "odwlogistics.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "strategicsolutionpartners.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hayesdco.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "abbottsfireandflood.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "martincr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "transcriptionplus.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wxnetwork.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "techsoftsystems.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ambassadorsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "acomedsupply.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "purplemountainsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "zmbz.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "cse-corp.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "kevinrhodesconsulting.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "kevasports.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ice.edu": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dumpsterdudez.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rmdadvertising.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "genevasupply.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "adams-inc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "enroutemarketing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tcgrecruit.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "midstarlab.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pacifichardwood.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "weareepc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "atpohio.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nitka.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nowcourier.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "et-t.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "katchencompany.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ratifiedtitle.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "landsel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "coldcreek.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "physique57.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sutherlinautomotive.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "diamondpharmacy.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pragmatek.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "agsgps.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "scottsdalepbs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "olgarogers.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "lambertvetsupply.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "combinedratio.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thelinkcompanies.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mayvin.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "behaviorfrontiers.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "spectacserv.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wearebond.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hadengrey.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "kidscarehomehealth.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aglobalresources.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "grandprairiefoods.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fastsigns.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "aacleaningcompany.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "leighfibers.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wthgis.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pioneerserviceinc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "holysaviorhospice.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thesalesmachine.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "opgomarketing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "academyfencebrokers.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sanjaytaxpro.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tedfordinsurance.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bradyservices.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pushmodels.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "richlandindustries.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gonextpage.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "e29marketing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "precisionenv.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "successmortgagepartners.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "hudsonprinting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "audioenhancement.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "freeformspaces.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stratus.hr": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "perryisearch.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bcianswers.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "royalpersonnel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "healthsource-solutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jwtull.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nepean.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gtiaz.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "skycomglobal.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "catalystactivation.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stylesstudiosfitness.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "prosodel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "baypro.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "servioconsulting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "arcpointlabs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sdl-az.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "homehelpershomecare.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nisoft.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "thesolvgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "emslab.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kingdomproductions.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hcpacon.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "campersinn.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "neavegroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bevandaproducts.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mediabridgeadvertising.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mce.care": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sportsheets.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "katocable.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "neo3.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tradebot.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "one-view.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "memawrx.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "trecksolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mbsi.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gold-group.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "jnsnext.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nationalemblem.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "lifelinemedications.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "viagiotech.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "envogueinternational.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "frenchcanvasawnings.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "body20.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "padelmates.se": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "visualquizbuilder.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "breadlosangeles.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "it-strat.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "carew.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "2sisters-sla.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "uniquehr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "staffzone.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "paranetgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hub365it.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "84lumber.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "beachballproperties.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "aviationrecruiting.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sitekick.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "nycanbuilders.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "lappelectric.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dmsna.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "americansolarandroofing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "accesscare.health": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mcalpinecontractingco.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "homewellcares.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "questrelocation.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "gps.dental": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "scrum.org": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "premierofdallas.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mindsmatterllc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "spectorcompanies.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "seafarerconsulting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "valhallan.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "southlakecounseling.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bluewingads.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "olea.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bodex.io": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "mcclellanlaw.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thehhteam.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "madsweat.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "jardum.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "charlesryan.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rsir.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "petroneassoc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "assurainc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "groffnetworks.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fortiuscap.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "iriscc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cra-z-art.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tandcmanagement.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vpdemandcreation.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vxsimaging.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "saltgrass.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "assurednursing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "corofoods.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "enchanted.tools": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "echomedianow.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bostoncenterless.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "supportiveis.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rosepallet.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "elitesoftwareautomation.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "revdojo.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "newyorkcomputerhelp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "awardwallet.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "newagelaboratories.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "textmygov.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "ameristatebank.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "signaturehomeservices.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "saygroup.net": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "fabricfarms.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gkpsolutions.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "theqsmgroup.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "agpros.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "computersosinc.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "digitalsouth.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gymguyz.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "skyhookops.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "saladandgo.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tesseon.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fletchline.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ufc.bz": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "midnightcookieco.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aapaving.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "eis.consulting": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "clinoutsolutions.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "flsamerica.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "tangentlogic.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ctcintl.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "mavenagi.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "asigovernment.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "northeastco.com": {
+    "pattern": "first_last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "openroad.la": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "youthathletesunited.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gdit.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "rochester.edu": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "walmart.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "gartner.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pwc.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "neuronfactory.ai": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "betaboxtechnologies.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "valutics.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "technosysies.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "sourcinginsights.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "salesgodcrm.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "infotechil.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "omnicomp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "theadleaf.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "syncsite.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "virio.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fundz.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "matchbox-digital-initiatives.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "contactswing.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "helix.solutions": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "biokortex.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "getorda.com": {
+    "pattern": "first.last",
+    "confirmed": 2,
+    "catch_all": false
+  },
+  "soundintel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "getriver.io": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vimcal.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "runway.team": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "meetsyntax.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "servicetarget.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gigantor.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "emrsupportgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "concreteengine.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dts-global.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "analytikus.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "blaze.tech": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mentra.glass": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "neural-lab.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "resolvebim.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "greg.app": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "botsplash.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mebebot.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "telm.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ravineo.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "convrt.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "icustomer.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "castellum.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gumloop.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "solidroad.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "postilize.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "objectsecurity.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "radious.pro": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "readytensor.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "preciseresource.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "intertru.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ifixgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ccm2.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "pinscreen.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bonfy.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "engineerup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "norahq.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thefword.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "socialcoach.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "buzzflow.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "gosprout.app": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "necgnet.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pintel.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "chekspend.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sklartechnology.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "adaptive6.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "thrivestack.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "accentgold.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aloqia.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "8flow.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "netyield.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "convergenttechsolutions.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "windowswear.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "voxwins.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "helpdeskcavalry.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "blockpartyapp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "saaffinance.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "distill.fyi": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rapydo.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "activateos.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "upward-technology.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "selectpowersystems.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tusaconsulting.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "irisagent.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "openart.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "terralytiq.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "voiceops.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "elloe.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rays-enterprises.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "robertstechs.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "feedbackintelligence.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "viralmango.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "phygicode.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "huma.finance": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "waterloodata.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "prestocharging.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aragonresearch.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "apriora.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "harpoon.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "getcacheflow.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "360technologyhub.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kendal.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "airwave.us": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hitcheck.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "heybeluga.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "quinn.live": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "katalystbrand.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "eventhq.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "koyeb.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "socratics.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "arrowpos.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "disclo.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "liquidonate.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mdevelopers.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "supportpay.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "webjoint.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "blubrry.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sendflex.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ordoro.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vaultapps.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "prosperstack.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "joinground.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dub.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "agentnoon.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "trustclarity.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "causeofakind.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "growmaple.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "smsit.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cidersoft.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "eulerapp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "poggio.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "digger.dev": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vao.world": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "curately.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "catalystxl.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "intellective.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nachonacho.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nexxa.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mastra.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "headerbiddr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kalder.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "alliconnect.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "layer.team": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ostrichcyber-risk.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aitp.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "powderfi.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "psykhe.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "decompute.run": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bakstage.ai": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "entertainmenttechnologists.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sustainableminds.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bushinfotechgroup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ajiledone.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "juntrax.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "geminos.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "appliedxl.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "starteryou.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "saas22.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "snickerdoodle.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "chargezoom.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "offdeal.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "emobot.fr": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tayrex.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "clubnft.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "winware.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sofx.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "lithespeed.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cypher.dog": {
+    "pattern": "first_last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "myteamfluence.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "tribble.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kmwllc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "championhq.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "eycrowd.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "alphanome.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cuseum.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "slingshot.fm": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "agencylabs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "uno.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "lavaa.health": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "shipscience.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vixtera.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "evetos.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ignitedata.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kodus.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "portal.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "workmagic.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "athenaintel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "navigating-grey.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rannsolve.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "groundswell.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "assorthealth.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hirebrain.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "amenitieshealth.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dataprivia.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "startglobal.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "visiblemagic.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rhythms.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "spurtest.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "percolata.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "swordsweeper.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aurasense.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "elis.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "factwise.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mentorcloud.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "brysk.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "apexknowledge.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "linkhub.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "snowfly.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "theabsolutepos.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "servicemob.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nettius.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "violetlabs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vmlanalytics.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "katalyzeai.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "infisical.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "onepiecelabs.xyz": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "fultonanalytics.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "atomic-canyon.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "portable.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "arago.inc": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "approveit.today": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "trmeric.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "niti.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "dowhistle.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "curateinsights.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "goperla.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "claid.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "autymate.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "intuitiolabs.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "briolink.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "massivedh.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "echo3d.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "robylon.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "justicebid.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stayfi.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "culturegenesis.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "legittai.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "pantheoncomputers.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "westernbid.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "consiliorit.com": {
+    "pattern": "first_last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "acorn.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "clarista.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "vicara.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nebulacloud.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bdr.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "angelbeat.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "type.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "minoa.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "emergent.sh": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "avonhealth.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "hatchproof.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "offsight.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "activepieces.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "industrility.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nyquistai.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "asksage.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "nexgenc.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "velt.dev": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "scalekit.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "spatiallaser.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "aracor.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "finchnow.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "paramark.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "textql.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "technicaldr.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "wave-ai.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "heritagedigital.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "bentoengine.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "requestly.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "funnelstory.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "originalfootwear.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "parkquility.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "joincandor.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cyberwrite.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "uselayerup.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "agilecareent.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "datazoom.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stacksync.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "feedcoyote.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "narrativa.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kawa.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "kadabrait.net": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "makeena.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "outset.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "qubrid.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "itforedu.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "sparkwise.co": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stably.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "csatlanta.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "rasimo.com": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "virtualzcomputing.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "supered.io": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "getroute.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "solo.one": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "propfuel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "withhansa.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "ituniversum.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "mindli.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "cornerstonex.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "getpalm.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "afscott.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "clockwork.ai": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "stratfordsolutionsinc.com": {
+    "pattern": "f.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "linear.app": {
+    "pattern": "catch_all",
+    "confirmed": 1,
+    "catch_all": true
+  },
+  "vercel.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  },
+  "basecamp.com": {
+    "pattern": "first.last",
+    "confirmed": 1,
+    "catch_all": false
+  }
+}
